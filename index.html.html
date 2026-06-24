@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca tu Carrera</title>
+    <!-- Importación de Fuente Premium Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-layout">
+        
+        <!-- COLUMNA IZQUIERDA: Franja de Publicidad Adaptable -->
+        <aside class="franja-publicidad-izquierda">
+            <div class="publicidad-wrapper">
+                <p class="txt-publicidad">PUBLICIDAD</p>
+                <img src="cultura imagenes/Correntinidad.jpg" alt="Escudo Empedrado" class="logo-muni">
+                <img src="cultura imagenes/Cultura.jpg" alt="Cultura">
+                <img src="cultura imagenes/Deporte.jpg" alt="Deporte">
+                <img src="cultura imagenes/Estudiantes.jpg" alt="Estudiantes">
+                <img src="cultura imagenes/Turismo.png" alt="Turismo">
+            </div>
+        </aside>
+
+        <!-- SECCIÓN DE CONTENIDO PRINCIPAL -->
+        <div class="site-content">
+            
+            <!-- HEADER CON LOGO Y NAVEGACIÓN -->
+            <header>
+                <form action="https://www.google.com/search" method="GET" target="_blank" class="google-search">
+                    <input type="text" name="q" placeholder="Buscar en Google...">
+                    <button type="submit">Buscar</button>
+                </form>
+                
+                <div class="logo-container">
+                    <div class="logo-icon">🎓</div>
+                    <div class="logo-text">
+                        <h1>Guía Universitaria</h1>
+                        <p>DE CORRIENTES</p>
+                    </div>
+                </div>
+                
+                <nav>
+                    <a href="#" class="active">Inicio</a>
+                    <a href="#">Departamentos</a>
+                    <a href="#">Carreras</a>
+                    <a href="#">Calendario</a>
+                    <a href="#">Orientación</a>
+                    <a href="#">Noticias</a>
+                    <a href="#">FAQ</a>
+                </nav>
+            </header>
+
+            <!-- BANNER CON CARRUSEL -->
+            <div class="banner-container">
+                <div class="carousel" id="carousel">
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1200&h=300&fit=crop');"></div>
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=300&fit=crop');"></div>
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1427504494786-7a89bda08852?w=1200&h=300&fit=crop');"></div>
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?w=1200&h=300&fit=crop');"></div>
+                </div>
+                <div class="banner-title">Guía Universitaria</div>
+            </div>
+
+            <!-- CONTENIDO DE LA PÁGINA -->
+            <main>
+                <h1 class="page-title">Ruta Universitaria</h1>
+                
+                <!-- Tarjeta con diseño Glassmorphism para los Desarrolladores -->
+                <div class="letras">
+                    <h4>Esta página está desarrollada por alumnos de la Escuela Técnica de Empedrado. Desarrollamos esta página con el fin de brindar una vista más amplia a los estudiantes acerca de sus oportunidades académicas dentro de la Provincia de Corrientes.</h4>
+                    <p class="dev-title">Desarrolladores:</p>
+                    <ul>
+                        <li>César Ariel Palacios</li>
+                        <li>Iván Alexis Palavecino</li>
+                        <li>Quintana Cherkez Adrian</li>
+                    </ul>
+                </div>
+
+                <!-- BUSCADOR -->
+                <div class="search-section">
+                    <form class="search-container" id="search-form">
+                        <label for="career-search" class="search-label">Buscar localidad</label>
+                        <div class="search-input-row">
+                            <input id="career-search" name="career-search" list="carreras" placeholder="Escribe y selecciona un departamento..." autocomplete="off">
+                            <button class="search-btn" type="submit">Ir</button>
+                        </div>
+                    </form>
+
+                    <datalist id="carreras">
+                        <option value="ISFD Bella Vista" data-url="institutos superiores/Bella Vista/isfd_bellavista.html"></option>
+                        <option value="ISFD DR JUAN PUJOL" data-url="Institutos Superiores/Berón de Astrada/Instituto Superior de Formación Docente Dr.Juan Pujol.html"></option>
+                        <option value="subsede ISFD caa´cati" data-url="Institutos Superiores\Concepción\Subsede Concepción del Instituto de Formación Docente Caa Catí.html"></option>
+                        <option value="instituto superior carmen molina llano" data-url="Institutos Superiores\Corrientes Capital\Instituto_Superior_Carmen_Molina_Llano.html"></option>
+                        <option value="Instituto Superior de Formacion Policial" data-url="Institutos Superiores\Corrientes Capital\Instituto_Superior_de_Formación_Policial.html"></option>
+                        <option value="Instituto Superior de Servicio" data-url="Carreras Universitarias/Ciencia Política y Gobierno.html"></option>
+                        <option value="Criminología y Seguridad" data-url="Carreras Universitarias/Criminología y Seguridad.html"></option>
+                        <option value="Relaciones Internacionales" data-url="Carreras Universitarias/Relaciones Internacionales.html"></option>
+                        <option value="Administración Hotelera" data-url="Carreras Universitarias/Administración Hotelera.html"></option>
+                        <option value="Diseño Gráfico" data-url="Carreras Universitarias/Diseño Gráfico.html"></option>
+                        <option value="Periodismo" data-url="Carreras Universitarias/Periodismo.html"></option>
+                        <option value="Relaciones Pública" data-url="Carreras Universitarias/Relaciones Pública.html"></option>
+                        <option value="Administración de Servicios de Salud" data-url="Carreras Universitarias/Administración de Servicios de Salud.html"></option>
+                        <option value="Licenciatura de Terapia Ocupacional" data-url="Carreras Universitarias/Licenciatura de Terapia Ocupacional.html"></option>
+                        <option value="Tecnicatura en Enfermería" data-url="Carreras Universitarias/Tecnicatura en Enfermería.html"></option>
+                        <option value="Ciencias de Datos" data-url="Carreras Universitarias/Ciencias de Datos.html"></option>
+                        <option value="Inteligencia Artificial y Robótica" data-url="Carreras Universitarias/Inteligencia Artificial y Robótica.html"></option>
+                        <option value="Seguridad Informática" data-url="Carreras Universitarias/Seguridad Informática.html"></option>
+                        <option value="Comercio Internacional" data-url="Carreras Universitarias/Comercio Internacional.html"></option>
+                        <option value="Contador Público" data-url="Carreras Universitarias/Contador Público.html"></option>
+                        <option value="Gestión de Recursos Humanos" data-url="Carreras Universitarias/Gestión de Recursos Humanos.html"></option>
+                        <option value="Licenciatura en Administración" data-url="Carreras Universitarias/Licenciatura en Administración.html"></option>
+                        <option value="Logística Global" data-url="Carreras Universitarias/Logística Global.html"></option>
+                        <option value="Marketing" data-url="Carreras Universitarias/Marketing.html"></option>
+                        <option value="Especialización en Marketing" data-url="Carreras Universitarias/Especialización en Marketing.html"></option>
+                        <option value="Maestría en Administración de Empresas (MBA)" data-url="Carreras Universitarias/Maestría en Administración de Empresas (MBA).html"></option>
+                        <option value="Carrera de Arquitectura" data-url="Carreras Universitarias/Carrera de Arquitectura.html"></option>
+                        <option value="Escribanía" data-url="Carreras Universitarias/Escribanía.html"></option>
+                        <option value="Ingeniería en Alimentos" data-url="Carreras Universitarias/Ingeniería en Alimentos.html"></option>
+                        <option value="Ingenieria en Sistemas de Información" data-url="Carreras Universitarias/Ingenieria en Sistemas de Información.html"></option>
+                        <option value="Licenciatura en Comercio Internacional" data-url="Carreras Universitarias/Licenciatura en Comercio Internacional.html"></option>
+                        <option value="Licenciatura en Criminalística" data-url="Carreras Universitarias/Licenciatura en Criminalística.html"></option>
+                    </datalist>
+
+                    <!-- Etiquetas decoradas -->
+                    <div class="tags-container">
+                        <a href="tags/Carreras de Salud.html" class="tag">Salud</a>
+                        <a href="tags/Carreras de Ingenierías.html" class="tag">Ingeniería</a>
+                        <a href="tags/Carreras de Profesorados.html" class="tag">Profesorados</a>
+                        <a href="tags/Carreras de Tecnología.html" class="tag">Tecnología</a>
+                        <a href="tags/Carreras de Agropecuaria.html" class="tag">Agropecuaria</a>
+                    </div>
+                </div>
+
+                <h2 class="centered-heading">Institutos Terciarios y Universidades en cada Departamento de la Provincia:</h2>
+
+                <!-- FILA PRINCIPAL: MAPA + ACORDEÓN -->
+                <div class="main-row">
+                    <aside class="sidebar">
+                        <div class="accordion">
+                            <!-- Sección 1: Departamentos -->
+                            <div class="accordion-item">
+                                <input type="checkbox" id="section1">
+                                <label for="section1" class="accordion-header">
+                                    <span>Departamentos</span>
+                                    <span class="accordion-icon">▼</span>
+                                </label>
+                                <div class="accordion-content">
+                                    <div class="accordion-body">
+                                        <p>Programas educativos:</p>
+                                        <ul class="button-list" id="departments-list">
+                                            <li><a href="Departamentos/corrientes_capital.html">Corrientes capital</a></li>
+                                            <li><a href="Departamentos/Bella_Vista.html">Bella Vista</a></li>
+                                            <li><a href="Departamentos/Berón_de_Astrada.html">Berón de Astrada</a></li>
+                                            <li><a href="Departamentos/Concepción.html">Concepción</a></li>
+                                            <li><a href="Departamentos/curuzú_cuatiá.html">Curuzú Cuatiá</a></li>
+                                            <li><a href="Departamentos/Empedrado.html">Empedrado</a></li>
+                                            <li><a href="Departamentos/esquina.html">Esquina</a></li>
+                                            <li><a href="Departamentos/General_alvear.html">General Alvear</a></li>
+                                            <li><a href="Departamentos/General_Paz.html">General Paz</a></li>
+                                            <li><a href="Departamentos/Goya.html">Goya</a></li>
+                                            <li><a href="Departamentos/Itatí.html">Itatí</a></li>
+                                            <li><a href="Departamentos/Ituzaingó.html">Ituzaingó</a></li>
+                                            <li><a href="Departamentos/Lavalle.html">Lavalle</a></li>
+                                            <li><a href="Departamentos/Mburucuyá.html">Mburucuyá</a></li>
+                                            <li><a href="Departamentos/Mercedes.html">Mercedes</a></li>
+                                            <li><a href="Departamentos/monte_caseros.html">Monte Caseros</a></li>
+                                            <li><a href="Departamentos/Paso_de_los_Libres.html">Paso de los Libres</a></li>
+                                            <li><a href="Departamentos/Saladas.html">Saladas</a></li>
+                                            <li><a href="Departamentos/San_Cosme.html">San Cosme</a></li>
+                                            <li><a href="Departamentos/San_Luis_Del_Palmar.html">San Luis Del Palmar</a></li>
+                                            <li><a href="Departamentos/san_martin.html">San Martín</a></li>
+                                            <li><a href="Departamentos/San_Miguel.html">San Miguel</a></li>
+                                            <li><a href="Departamentos/San_Roque.html">San Roque</a></li>
+                                            <li><a href="Departamentos/santo_tome.html">Santo Tomé</a></li>
+                                            <li><a href="Departamentos/sauce.html">Sauce</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sección 2: Acerca de -->
+                            <div class="accordion-item">
+                                <input type="checkbox" id="section-acerca">
+                                <label for="section-acerca" class="accordion-header">
+                                    <span>Acerca de</span>
+                                    <span class="accordion-icon">▼</span>
+                                </label>
+                                <div class="accordion-content">
+                                    <div class="accordion-body">
+                                        <p>Ruta Universitaria — información sobre el proyecto y objetivos.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sección 3: Contactos -->
+                            <div class="accordion-item">
+                                <input type="checkbox" id="section-contactos">
+                                <label for="section-contactos" class="accordion-header">
+                                    <span>Contactos</span>
+                                    <span class="accordion-icon">▼</span>
+                                </label>
+                                <div class="accordion-content">
+                                    <div class="accordion-body">
+                                        <ul class="button-list">
+                                            <li>Escuela Técnica de Empedrado</li>
+                                            <li>Correo: ppqqcsp@gmail.com</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- CONTENEDOR DEL MAPA -->
+                    <div class="map-panel">
+                        <div class="map-frame">
+                            <img src="imagen/corrientes1.jpg" alt="Mapa de Corrientes" class="map-image">
+                            <a href="Departamentos/corrientes_capital.html"><div class="marker m1" data-tooltip="Corrientes capital · 18 establecimientos"></div></a>
+                            <a href="Departamentos/Bella_Vista.html"><div class="marker m2" data-tooltip="Bella Vista · 2 establecimientos"></div></a>
+                            <a href="Departamentos/Berón_de_Astrada.html"><div class="marker m3" data-tooltip="Berón de Astrada · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Concepción.html"><div class="marker m4" data-tooltip="Concepción · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Curuzú_Cuatiá.html"><div class="marker m5" data-tooltip="Curuzú Cuatiá · 3 establecimientos"></div></a>
+                            <a href="Departamentos/Empedrado.html"><div class="marker m6" data-tooltip="Empedrado · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Esquina.html"><div class="marker m7" data-tooltip="Esquina · 3 establecimientos"></div></a>
+                            <a href="Departamentos/General_Alvear.html"><div class="marker m8" data-tooltip="General Alvear · 1 establecimiento"></div></a>
+                            <a href="Departamentos/General_Paz.html"><div class="marker m9" data-tooltip="General Paz · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Goya.html"><div class="marker m10" data-tooltip="Goya · 4 establecimientos"></div></a>
+                            <a href="Departamentos/Itatí.html"><div class="marker m11" data-tooltip="Itatí · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Ituzaingó.html"><div class="marker m12" data-tooltip="Ituzaingó · 2 establecimientos"></div></a>
+                            <a href="Departamentos/Lavalle.html"><div class="marker m13" data-tooltip="Lavalle · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Mburucuyá.html"><div class="marker m14" data-tooltip="Mburucuyá · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Mercedes.html"><div class="marker m15" data-tooltip="Mercedes · 1 establecimiento"></div></a>
+                            <a href="Departamentos/Monte_Caseros.html"><div class="marker m16" data-tooltip="Monte Caseros · 4 establecimientos"></div></a>
+                            <a href="Departamentos/Paso_de_los_Libres.html"><div class="marker m17" data-tooltip="Paso de los Libres · 2 establecimientos"></div></a>
+                            <a href="Departamentos/Saladas.html"><div class="marker m18" data-tooltip="Saladas · 2 establecimientos"></div></a>
+                            <a href="Departamentos/San_Cosme.html"><div class="marker m19" data-tooltip="San Cosme · 1 establecimiento"></div></a>
+                            <a href="Departamentos/San_Luis_del_Palmar.html"><div class="marker m20" data-tooltip="San Luis del Palmar · 1 establecimiento"></div></a>
+                            <a href="Departamentos/San_Martín.html"><div class="marker m21" data-tooltip="San Martín · 1 establecimiento"></div></a>
+                            <a href="Departamentos/San_Miguel.html"><div class="marker m22" data-tooltip="San Miguel · 1 establecimiento"></div></a>
+                            <a href="Departamentos/San_Roque.html"><div class="marker m23" data-tooltip="San Roque · 1 establecimiento"></div></a>
+                            <a href="Departamentos/santo_tome.html"><div class="marker m24" data-tooltip="Santo Tomé · 4 establecimientos"></div></a>
+                            <a href="Departamentos/Sauce.html"><div class="marker m25" data-tooltip="Sauce · 1 establecimiento"></div></a>
+                        </div>
+                        <p class="map-note">Pasa el cursor sobre el marcador rojo para ver el departamento y la cantidad de establecimientos.</p>
+                    </div>
+                </div>
+
+                <!-- GALERÍA DE IMÁGENES DE ABAJO DECORADA -->
+                <div class="gallery-container">
+                    <img src="cultura imagenes/404559.jpg" alt="Cultura Corrientes" class="img-recortada">
+                    <img src="cultura imagenes/69079w790h526c.jpg.webp" alt="Paisaje" class="img-recortada">
+                    <img src="cultura imagenes/Correntinidad.jpg" alt="Tradición" class="img-recortada">
+                    <img src="cultura imagenes/images (1).jfif" alt="Estudiantes" class="img-recortada">
+                    <img src="cultura imagenes/images.jfif" alt="Campus Universitario" class="img-recortada">
+                    <img src="cultura imagenes/maxresdefault-974x550-1-625x353.jpg" alt="Costanera" class="img-recortada">
+                    <img src="cultura imagenes/284057w850h566c.jpg.webp" alt="Chamame" class="img-recortada">
+                    <img src="cultura imagenes/images (2).jfif" alt="Universitarios" class="img-recortada">
+                </div>
+            </main>
+        </div>
+    </div>
+
+ 
